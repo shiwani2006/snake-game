@@ -1,9 +1,3 @@
-This is a solid computer vision project! Since you are using `cvzone`, `OpenCV`, and `MediaPipe` (via the HandDetector), your README should emphasize the "AI-powered" and "interactive" nature of the game.
-
-Here is a professionally structured `README.md` file tailored for your repository.
-
----
-
 # AI Virtual Snake Game 🐍🍩
 
 An interactive, hand-controlled Snake Game built using **Python**, **OpenCV**, and **MediaPipe**. Instead of using a keyboard, you control the snake's movement by moving your index finger in front of your webcam. Eat the donuts to grow longer and increase your score!
